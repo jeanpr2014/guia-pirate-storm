@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-11-29T04:49:35Z";
+window.EVENTOS_ATUALIZADO = "2026-11-29T14:49:40Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "Battleground Week December 7: Pirate's Dominion",
