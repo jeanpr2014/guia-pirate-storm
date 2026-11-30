@@ -1,6 +1,12 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-11-30T05:25:14Z";
+window.EVENTOS_ATUALIZADO = "2026-11-30T17:55:13Z";
 window.EVENTOS_FEED = [
+  {
+    "titulo": "Pirate Fest Rescheduled",
+    "link": "https://board-en.piratestorm.com/threads/pirate-fest-rescheduled.28152/",
+    "data": "2026-11-30T16:50:12Z",
+    "resumo": "Ahoy Pirates, The interrupted Pirate Fest from Novemeber 17th has been rescheduled for December 13th. Best Regards! Your Pirate Storm Team"
+  },
   {
     "titulo": "Battleground Week December 7: Pirate's Dominion",
     "link": "https://board-en.piratestorm.com/threads/battleground-week-december-7-pirates-dominion.28143/",
@@ -84,12 +90,6 @@ window.EVENTOS_FEED = [
     "link": "https://board-en.piratestorm.com/threads/thrill-of-the-hunt.23498/",
     "data": "2026-07-09T14:45:55Z",
     "resumo": "Ahoy, This last update to the Great Pirate Tournament brings a new event for you to join. Every day between July 26 and August 8, 2016, you can play the new daily quest 'You Can Swim But You Can't Hide' Successful completion of the quest unlocks a new bonus ma…"
-  },
-  {
-    "titulo": "PVP Season1 - ALL Servers",
-    "link": "https://board-en.piratestorm.com/threads/pvp-season1-all-servers.28072/",
-    "data": "2026-07-09T14:34:38Z",
-    "resumo": "Ahoy Pirates, An attempt to re-do PVP Season 1 has been scheduled for ALL Servers . Begin Date: 2026-08-09 00:00:00 (local server time) ​ While the season is active you can earn points to unlock new insignias and rank titles, you also unlock items while procee…"
   }
 ];
 window.EVENTOS_AUTO = [
