@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-11-30T17:55:13Z";
+window.EVENTOS_ATUALIZADO = "2026-12-01T08:14:27Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "Pirate Fest Rescheduled",
