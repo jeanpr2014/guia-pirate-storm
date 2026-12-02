@@ -1,6 +1,12 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-01T08:14:27Z";
+window.EVENTOS_ATUALIZADO = "2026-12-02T09:52:00Z";
 window.EVENTOS_FEED = [
+  {
+    "titulo": "Price Overboard Week",
+    "link": "https://board-en.piratestorm.com/threads/price-overboard-week.23670/",
+    "data": "2026-12-01T17:21:01Z",
+    "resumo": "Ahoy, Pirates! Pirates do enjoy a mostly autonomous existence, but that doesn’t change the fact that they can’t control everything. No, the only thing to do is learn to accept life as it comes. Mother Nature, for instance, is a force to be reckoned with – she…"
+  },
   {
     "titulo": "Pirate Fest Rescheduled",
     "link": "https://board-en.piratestorm.com/threads/pirate-fest-rescheduled.28152/",
@@ -84,12 +90,6 @@ window.EVENTOS_FEED = [
     "link": "https://board-en.piratestorm.com/threads/battleground-week-capture-the-flag.28082/",
     "data": "2026-07-28T13:50:55Z",
     "resumo": "Ahoy Pirates! The next battleground week, Capture the Flag, will start on Monday, 2026-08-10. · (Playable) Event Start: 2026-08-10 (Monday) 12:00:00 local server time · (Playable) Event End: 2026-08-17 (Monday) 11:59:59 local server time · Medals in Payment: 2…"
-  },
-  {
-    "titulo": "Thrill of the hunt",
-    "link": "https://board-en.piratestorm.com/threads/thrill-of-the-hunt.23498/",
-    "data": "2026-07-09T14:45:55Z",
-    "resumo": "Ahoy, This last update to the Great Pirate Tournament brings a new event for you to join. Every day between July 26 and August 8, 2016, you can play the new daily quest 'You Can Swim But You Can't Hide' Successful completion of the quest unlocks a new bonus ma…"
   }
 ];
 window.EVENTOS_AUTO = [
