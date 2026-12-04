@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-04T09:25:55Z";
+window.EVENTOS_ATUALIZADO = "2026-12-04T20:09:03Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "Price Overboard Week",
