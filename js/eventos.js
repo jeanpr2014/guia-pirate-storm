@@ -1,6 +1,12 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-08T06:00:13Z";
+window.EVENTOS_ATUALIZADO = "2026-12-08T17:57:46Z";
 window.EVENTOS_FEED = [
+  {
+    "titulo": "PVP Ranking and Bug with Payment",
+    "link": "https://board-en.piratestorm.com/threads/pvp-ranking-and-bug-with-payment.28158/",
+    "data": "2026-12-08T16:39:03Z",
+    "resumo": "Ahoy Pirates, The glitch that occurred with purchasing from the Merchant has been fixed. There is still an issue with the PVP Rankings that is being addressed. Most servers are displaying the correct Overall Total PVP. There were some adjustments made to the E…"
+  },
   {
     "titulo": "Price Overboard Week",
     "link": "https://board-en.piratestorm.com/threads/price-overboard-week.23670/",
@@ -84,12 +90,6 @@ window.EVENTOS_FEED = [
     "link": "https://board-en.piratestorm.com/threads/battleground-week-august-22-pirates-dominion.28092/",
     "data": "2026-08-14T11:11:28Z",
     "resumo": "Ahoy Pirates! The next battleground week will start on Saturday, August 22. · (Playable) Event Start: 2026-08-22 (Saturday) 12:00:00 local server time · (Playable) Event End: 2026-08-29 (Saturday) 11:59:59 local server time · Medals in Payment: 2026-08-22 (Sat…"
-  },
-  {
-    "titulo": "Battleground Week - Capture the Flag",
-    "link": "https://board-en.piratestorm.com/threads/battleground-week-capture-the-flag.28082/",
-    "data": "2026-07-28T13:50:55Z",
-    "resumo": "Ahoy Pirates! The next battleground week, Capture the Flag, will start on Monday, 2026-08-10. · (Playable) Event Start: 2026-08-10 (Monday) 12:00:00 local server time · (Playable) Event End: 2026-08-17 (Monday) 11:59:59 local server time · Medals in Payment: 2…"
   }
 ];
 window.EVENTOS_AUTO = [
