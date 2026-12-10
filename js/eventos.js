@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-09T19:45:48Z";
+window.EVENTOS_ATUALIZADO = "2026-12-10T12:17:41Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "PVP Ranking and Bug with Payment",
