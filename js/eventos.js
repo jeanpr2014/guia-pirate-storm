@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-19T11:16:57Z";
+window.EVENTOS_ATUALIZADO = "2026-12-19T16:19:18Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "Battleground Week December 21: Thunderball",
