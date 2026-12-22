@@ -1,6 +1,12 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2026-12-22T13:14:58Z";
+window.EVENTOS_ATUALIZADO = "2026-12-22T22:39:30Z";
 window.EVENTOS_FEED = [
+  {
+    "titulo": "Battleground Week January 4: Spider Bay",
+    "link": "https://board-en.piratestorm.com/threads/battleground-week-january-4-spider-bay.28169/",
+    "data": "2026-12-22T14:39:25Z",
+    "resumo": "Ahoy Pirates, The next battle ground week will start on Monday, January 4: Spider Bay · (Playable) Event Start: 2027-01-04 (Monday) 12:00:00 local server time · (Playable) Event End: 2027-01-11 (Monday) 11:59:59 local server time · Medals in Payment: 2027-01-0…"
+  },
   {
     "titulo": "Battleground Week December 21: Thunderball",
     "link": "https://board-en.piratestorm.com/threads/battleground-week-december-21-thunderball.28144/",
@@ -84,15 +90,16 @@ window.EVENTOS_FEED = [
     "link": "https://board-en.piratestorm.com/threads/pvp-season-eu2.28108/",
     "data": "2026-09-11T12:29:19Z",
     "resumo": "Ahoy Pirates, The current PVP Season is not working correctly on the EU2 Server. The team is working to try and fix the issue without the disruption to the other servers. We hope to have the issue resolved by the beginning of the new week. We apologize for any…"
-  },
-  {
-    "titulo": "Battleground Week September 7: Thunderball",
-    "link": "https://board-en.piratestorm.com/threads/battleground-week-september-7-thunderball.28098/",
-    "data": "2026-08-31T19:43:34Z",
-    "resumo": "Ahoy Pirates, The next Battleground has been scheduled: (Playable) Event Start: 2026-09-07 (Monday) 12:00:00 local server time (Playable) Event End: 2026-09-14 (Monday) 11:59:59 local server time Medals in Payment: 2026-09-07 (Monday) 12:00:00 local server tim…"
   }
 ];
 window.EVENTOS_AUTO = [
+  {
+    "nome": "Battleground Week January 4: Spider Bay",
+    "inicio": "2027-01-04T12:00:00",
+    "fim": "2027-01-11T11:59:59",
+    "desc": "Datas no horario do servidor. Veja o anuncio oficial para regras e recompensas.",
+    "link": "https://board-en.piratestorm.com/threads/battleground-week-january-4-spider-bay.28169/"
+  },
   {
     "nome": "Battleground Week December 21: Thunderball",
     "inicio": "2026-12-21T12:00:00",
@@ -155,12 +162,5 @@ window.EVENTOS_AUTO = [
     "fim": "2026-08-29T11:59:59",
     "desc": "Datas no horario do servidor. Veja o anuncio oficial para regras e recompensas.",
     "link": "https://board-en.piratestorm.com/threads/battleground-week-august-22-pirates-dominion.28092/"
-  },
-  {
-    "nome": "Battleground Week - Capture the Flag",
-    "inicio": "2026-08-10T12:00:00",
-    "fim": "2026-08-17T11:59:59",
-    "desc": "Datas no horario do servidor. Veja o anuncio oficial para regras e recompensas.",
-    "link": "https://board-en.piratestorm.com/threads/battleground-week-capture-the-flag.28082/"
   }
 ];
