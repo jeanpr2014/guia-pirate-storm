@@ -1,5 +1,5 @@
 /* Arquivo gerado automaticamente por scripts/atualizar-eventos.ps1 - nao edite a mao. */
-window.EVENTOS_ATUALIZADO = "2027-01-02T04:16:06Z";
+window.EVENTOS_ATUALIZADO = "2027-01-02T12:50:55Z";
 window.EVENTOS_FEED = [
   {
     "titulo": "Battleground Week January 4: Spider Bay",
